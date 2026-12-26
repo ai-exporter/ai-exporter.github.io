@@ -29,9 +29,9 @@ const SITE_URL = "https://ai-exporter.github.io";
 
 export const metadata: Metadata = {
   title:
-    "AI Chat Exporter: Save ChatGPT, Gemini & AI Studio chats to PDF, Markdown & JSON",
+    "AI Chat Exporter: Save ChatGPT, Claude, Gemini & Google AI Studio chats to PDF, Markdown & JSON",
   description:
-    "Free Chrome extension to save and download ChatGPT, Gemini, and Google AI Studio conversations. Export chats to PDF, Markdown (.md), or JSON, privately. No servers, no cloud, no account required.",
+    "Free Chrome extension to save and export ChatGPT, Claude, Gemini, and Google AI Studio conversations to PDF, Markdown (.md), or JSON.",
   authors: [{ name: "Rajat Jain" }],
   icons: [{ rel: "icon", url: "/favicon.png" }],
   metadataBase: new URL(SITE_URL),
@@ -41,9 +41,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title:
-      "AI Chat Exporter: Save ChatGPT, Gemini & AI Studio chats to PDF, Markdown & JSON",
+      "AI Chat Exporter: Save ChatGPT, Claude, Gemini & Google AI Studio chats to PDF, Markdown & JSON",
     description:
-      "Free Chrome extension to save and download ChatGPT, Gemini, and Google AI Studio conversations. PDF, Markdown, JSON. Fully private, no servers.",
+      "Free Chrome extension to export ChatGPT, Claude, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON.",
     type: "website",
     url: "/",
     siteName: "AI Chat Exporter",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI Chat Exporter",
     description:
-      "Export ChatGPT, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON. Free, private, no account.",
+      "Export ChatGPT, Claude, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON. Free.",
     images: ["/og-image.svg"],
   },
   other: {
@@ -81,18 +81,18 @@ const softwareAppSchema = {
   browserRequirements: "Requires Google Chrome browser",
   url: SITE_URL,
   downloadUrl: "https://chromewebstore.google.com/detail/ai-chat-exporter-save-ai/pmccmopibnkjfmaddlloincblhcnmndd",
-  softwareVersion: "1.0.0",
-  datePublished: "2026-03-26",
+  softwareVersion: "2.3.0",
+  datePublished: "2026-12-01",
   dateModified: new Date().toISOString().split("T")[0],
   description:
-    "Free Chrome extension to export ChatGPT, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON. 100% local processing, no data upload.",
+    "Free Chrome extension to export ChatGPT, Claude, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON.",
   featureList: [
     "Export to PDF with dark mode support",
     "Export to Markdown: paste into Obsidian, Notion, or any editor",
     "Export to JSON for developers and automation",
     "Copy as Markdown to clipboard",
     "Auto-generated filenames from your first message",
-    "100% local processing, no data upload",
+    "Supports ChatGPT, Claude, Gemini, and Google AI Studio",
     "Full conversation capture with smart scrolling",
   ],
   offers: {
@@ -102,8 +102,8 @@ const softwareAppSchema = {
   },
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.6",
-    ratingCount: "19",
+    ratingValue: "4.4",
+    ratingCount: "23",
     bestRating: "5",
   },
   author: {
@@ -121,7 +121,7 @@ const faqSchema = {
       name: "Does AI Chat Exporter send my conversations to any server?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Everything runs locally in your browser. Your conversations are never uploaded or sent anywhere. An optional anonymous uninstall survey (via Chrome's uninstall API) opens only if you choose to fill it out. No data is collected automatically.",
+        text: "It reads conversation data from the supported platform pages in your browser. An optional Typeform uninstall survey (https://form.typeform.com/to/v8uMY1gu) opens only if you choose to fill it out.",
       },
     },
     {
@@ -134,10 +134,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Does it work with ChatGPT, Gemini, and Google AI Studio?",
+      name: "Does it work with ChatGPT, Claude, Gemini, and Google AI Studio?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. It works on chatgpt.com, chat.openai.com, gemini.google.com, and aistudio.google.com.",
+        text: "Yes. It works on chatgpt.com, chat.openai.com, claude.ai on individual chat pages, gemini.google.com, and aistudio.google.com.",
       },
     },
     {
@@ -145,7 +145,7 @@ const faqSchema = {
       name: "Is the extension free?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, 100% free with no limits, no account, and no paywall.",
+        text: "Yes, free with no paywall.",
       },
     },
     {
@@ -185,7 +185,7 @@ const faqSchema = {
       name: "What's the difference between PDF and Markdown export?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "PDF is a formatted document for sharing/printing. Markdown is plain text with formatting for editing in notes apps.",
+        text: "PDF is a formatted document for printing. Markdown is plain text with formatting for editing in notes apps.",
       },
     },
   ],
@@ -196,10 +196,10 @@ const organizationSchema = {
   "@type": "Organization",
   name: "AI Chat Exporter",
   url: SITE_URL,
-  logo: `${SITE_URL}/assets/logo-placeholder.png`,
+  logo: `${SITE_URL}/logo-mark.png`,
   contactPoint: {
     "@type": "ContactPoint",
-    email: "rajatjain.dev@gmail.com",
+    email: "hello.rajatjain@gmail.com",
     contactType: "customer support",
   },
   sameAs: ["https://github.com/ai-exporter/ai-exporter.github.io"],
@@ -211,7 +211,7 @@ const webSiteSchema = {
   name: "AI Chat Exporter",
   url: SITE_URL,
   description:
-    "Free Chrome extension to save and export ChatGPT, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON.",
+    "Free Chrome extension to save and export ChatGPT, Claude, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON.",
   inLanguage: "en-US",
   dateModified: new Date().toISOString().split("T")[0],
   datePublished: "2026-03-26",
@@ -229,7 +229,7 @@ const personSchema = {
   sameAs: ["https://github.com/Rajat-XR"],
   contactPoint: {
     "@type": "ContactPoint",
-    email: "rajatjain.dev@gmail.com",
+    email: "hello.rajatjain@gmail.com",
     contactType: "customer support",
   },
 };
@@ -239,13 +239,13 @@ const howToSchema = {
   "@type": "HowTo",
   name: "How to Export AI Conversations",
   description:
-    "Export any ChatGPT, Gemini, or Google AI Studio chat to PDF, Markdown, or JSON in three steps using the free AI Chat Exporter Chrome extension.",
+    "Export any ChatGPT, Claude, Gemini, or Google AI Studio chat to PDF, Markdown, or JSON in three steps using the free AI Chat Exporter Chrome extension.",
   step: [
     {
       "@type": "HowToStep",
       position: 1,
       name: "Open Chat",
-      text: "Navigate to any conversation in ChatGPT, Gemini, or Google AI Studio.",
+      text: "Navigate to any conversation in ChatGPT, Claude, Gemini, or Google AI Studio.",
     },
     {
       "@type": "HowToStep",
@@ -257,7 +257,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 3,
       name: "Export",
-      text: "Hit Export Now or Copy. Your file downloads instantly or it is in your clipboard. Runs in under 3 seconds for most chats.",
+      text: "Hit Export Now or Copy. Your file downloads, or it is in your clipboard.",
     },
   ],
 };
@@ -281,7 +281,7 @@ export default function RootLayout({
         <link
           rel="preload"
           as="image"
-          href="/assets/extension-screenshot-placeholder.png"
+          href="/assets/extension-screenshot.png"
           fetchPriority="high"
         />
 
@@ -327,9 +327,9 @@ export default function RootLayout({
         <noscript>
           <h1>AI Chat Exporter: Free Chrome Extension</h1>
           <p>
-            Save and export your ChatGPT, Gemini, and Google AI Studio conversations to PDF,
-            Markdown, or JSON. This free Chrome extension processes everything
-            locally in your browser, with no servers, no cloud, no account required.
+            Save and export your ChatGPT, Claude, Gemini, and Google AI Studio
+            conversations to PDF, Markdown, or JSON. This free Chrome extension
+            processes your data in your browser.
           </p>
           <h2>Export Formats</h2>
           <ul>
@@ -343,14 +343,12 @@ export default function RootLayout({
             </li>
             <li>Copy as Markdown to clipboard</li>
             <li>Auto-generated filenames from your first message</li>
-            <li>100% local processing, no data upload</li>
             <li>Full conversation capture with smart scrolling</li>
           </ul>
           <h2>Supported Models</h2>
           <p>
-            Works with all Gemini models in ChatGPT, Gemini, and Google AI Studio: Gemini 1.5 Pro,
-            Gemini 2.0 Flash, Gemini 2.5 Pro, Gemini 3 Flash, Gemini 3.1 Pro,
-            Gemini 3.1 Flash, and all future models.
+            Works with ChatGPT, Claude (individual chat pages), Gemini,
+            and Google AI Studio.
           </p>
           <p>
             <a href="https://chromewebstore.google.com/detail/ai-chat-exporter-save-ai/pmccmopibnkjfmaddlloincblhcnmndd">

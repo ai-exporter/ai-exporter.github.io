@@ -12,7 +12,7 @@
 
   <!-- Description -->
   <text x="600" y="360" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="22" fill="#0F0F0F" opacity="0.7">
-    Save ChatGPT, Gemini &amp; AI Studio conversations
+    Save ChatGPT, Claude, Gemini &amp; Google AI Studio conversations
   </text>
 
   <!-- Format badges -->
@@ -28,7 +28,7 @@
   <!-- Privacy badge -->
   <rect x="420" y="460" width="360" height="34" rx="8" fill="white" stroke="#0F0F0F" strokeWidth="1.2"/>
   <text x="600" y="482" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13" fill="#0F0F0F" opacity="0.6">
-    ✦ 100% local · No servers · No account required
+    Conversations stay on your device
   </text>
 
   <!-- Footer -->

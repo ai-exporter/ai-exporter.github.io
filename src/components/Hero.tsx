@@ -30,11 +30,7 @@ const Hero = () => {
           <div className="flex flex-wrap items-center justify-center gap-2">
             <span className="chip">
               <Star className="h-3.5 w-3.5 fill-[#f59e0b] text-[#f59e0b]" />
-              4.6 · Chrome Web Store rating
-            </span>
-            <span className="chip">
-              <Sparkles className="h-3.5 w-3.5 text-forest" />
-              Used by 1,800+ people weekly
+              4.4 · Chrome Web Store rating
             </span>
           </div>
 
@@ -46,10 +42,10 @@ const Hero = () => {
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-[17px] leading-8 text-body sm:text-lg">
-            Save any ChatGPT, Gemini, or AI Studio chat as formatted PDF,
-            Markdown, or JSON. Download locally.{" "}
+            Save any ChatGPT, Claude, Gemini, or Google AI Studio chat as formatted PDF,
+            Markdown, or JSON.{" "}
             <strong className="font-semibold text-ink">
-              Your conversations stay private, no accounts.
+              Your data stays on your device, no accounts.
             </strong>
           </p>
 
@@ -73,12 +69,11 @@ const Hero = () => {
 
           <p className="mt-6 flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 text-xs text-muted sm:gap-x-2 sm:text-sm">
             <ShieldCheck className="hidden h-4 w-4 shrink-0 text-forest sm:block" />
-            <span className="whitespace-nowrap">Local only</span>
             <span className="whitespace-nowrap">
               <span aria-hidden="true" className="mr-1.5 text-muted/60">
                 ·
               </span>
-              Conversations never leave your browser
+              Conversations stay on your device
             </span>
             <span className="whitespace-nowrap">
               <span aria-hidden="true" className="mr-1.5 text-muted/60">
@@ -108,10 +103,10 @@ const Hero = () => {
                 </span>
                 <span>
                   <span className="block text-xs font-semibold text-ink">
-                    PDF ready
+                    PDF export
                   </span>
                   <span className="block text-[10px] text-muted">
-                    12 pages · 2.4 MB
+                    Opens a print view
                   </span>
                 </span>
                 <Check className="h-3.5 w-3.5 text-forest" />
@@ -150,7 +145,7 @@ const Hero = () => {
                     JSON exported
                   </span>
                   <span className="block text-[10px] text-muted">
-                    Structured & local
+                    Structured data
                   </span>
                 </span>
               </div>
@@ -214,7 +209,7 @@ const Hero = () => {
                 {/* Extension popup */}
                 <div className="relative mx-auto w-full max-w-[360px]">
                   <img
-                    src="/assets/extension-screenshot-placeholder.png"
+                    src="/assets/extension-screenshot.png"
                     alt="AI Chat Exporter extension popup showing PDF, Markdown, and JSON export options with dark mode toggle and progress bar"
                     className="h-auto w-full rounded-2xl border border-hairline shadow-[0_20px_50px_rgba(16,24,40,0.18)]"
                     loading="eager"
@@ -240,6 +235,15 @@ const Hero = () => {
                 src="/logos/chatgpt.webp"
                 alt="ChatGPT"
                 width={400}
+                height={120}
+                className="h-5 w-auto opacity-70 grayscale sm:h-7"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                src="/logos/claude.webp"
+                alt="Claude"
+                width={636}
                 height={120}
                 className="h-5 w-auto opacity-70 grayscale sm:h-7"
                 loading="lazy"

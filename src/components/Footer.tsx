@@ -39,9 +39,9 @@ const Footer = () => {
           <div>
             <Logo dark />
             <p className="mt-5 max-w-sm text-[14px] leading-7 text-white/65">
-              Save and export your ChatGPT, Gemini, and Google AI Studio
-              conversations to PDF, Markdown, and JSON, 100% free. Your chat
-              content stays private.
+              Save and export your ChatGPT, Claude, Gemini, and Google AI
+              Studio conversations to PDF, Markdown, and JSON. Your data
+              stays on your device.
             </p>
 
             <div className="mt-6 flex flex-wrap gap-2">
@@ -112,7 +112,7 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:rajatjain.dev@gmail.com"
+                  href="mailto:hello.rajatjain@gmail.com"
                   className="inline-flex items-center gap-1.5 text-[13.5px] text-white/70 transition-colors hover:text-white"
                 >
                   <Mail className="h-3 w-3" />
@@ -123,16 +123,17 @@ const Footer = () => {
 
             <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.06] px-3 py-1.5 text-[10.5px] font-medium text-white/60">
               <ShieldCheck className="h-3.5 w-3.5 text-mint" />
-              Local only, always
+              Conversations stay on your device
             </div>
           </div>
         </div>
 
         <div className="flex flex-col gap-6 border-b border-white/10 py-7 sm:flex-row sm:items-center sm:justify-between">
           <p className="max-w-md text-[11px] leading-5 text-white/40">
-            ChatGPT is a trademark of OpenAI. Gemini and Google AI Studio are
-            trademarks of Google LLC. Not affiliated with or endorsed by OpenAI
-            or Google LLC.
+            ChatGPT is a trademark of OpenAI. Claude is a trademark of
+            Anthropic. Gemini and Google AI Studio are trademarks of Google
+            LLC. Not affiliated with or endorsed by OpenAI, Anthropic, or
+            Google LLC.
           </p>
           <div className="flex flex-wrap items-center gap-3">
             <a
@@ -175,7 +176,7 @@ const Footer = () => {
             Jain.
           </p>
           <p className="font-mono text-[10px] tracking-wide text-white/35">
-            v2.2.0 · Local-first
+            v2.3.0
           </p>
         </div>
 

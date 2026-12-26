@@ -220,12 +220,12 @@ const PrivacyPreview = () => (
         <ShieldCheck className="h-7 w-7 text-ink" strokeWidth={1.6} />
       </div>
       <p className="mt-3 text-[10px] font-semibold text-ink">
-        Private by default
+        Data stays on your device
       </p>
       <div className="mt-3 grid w-full grid-cols-3 gap-2">
         {[
-          { value: "0", label: "uploads" },
-          { value: "0", label: "servers" },
+          { value: "4", label: "platforms" },
+          { value: "3", label: "formats" },
           { value: "0", label: "accounts" },
         ].map((stat) => (
           <div
@@ -304,8 +304,8 @@ const Features = () => {
             <strong className="font-semibold text-ink">
               AI Chat Exporter
             </strong>{" "}
-            is a free Chrome extension that exports ChatGPT, Gemini, and Google
-            AI Studio conversations to PDF, Markdown, and JSON files.
+            is a free Chrome extension that exports ChatGPT, Claude, Gemini,
+            and Google AI Studio conversations to PDF, Markdown, and JSON files.
           </p>
         </div>
 
@@ -349,7 +349,7 @@ const Features = () => {
           <FeatureCard
             icon={ShieldCheck}
             title="Private by Design"
-            description="No server, no API calls, no account. Your conversations stay on your device. An anonymous uninstall survey (via Chrome's API) is optional. No data is sent otherwise."
+            description="Data is read from the supported platform pages and processed on your device. An optional Typeform uninstall survey (https://form.typeform.com/to/v8uMY1gu) is available when you uninstall."
             className="lg:col-span-5"
           >
             <PrivacyPreview />
@@ -358,7 +358,7 @@ const Features = () => {
           <FeatureCard
             icon={ScrollText}
             title="Full Conversation Capture"
-            description="ChatGPT, Gemini and AI Studio use virtual rendering. The extension performs an intelligent multi-pass scroll to capture every turn, even in 100+ message chats."
+            description="ChatGPT, Gemini, and Google AI Studio use virtual rendering; Claude is captured from individual chat pages. The extension performs an intelligent multi-pass scroll to capture every turn, even in 100+ message chats."
             className="lg:col-span-7"
           >
             <CapturePreview />

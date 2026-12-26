@@ -90,7 +90,7 @@ const Reviews = () => {
                 ))}
               </span>
               <span className="whitespace-nowrap text-[12px] font-semibold text-ink">
-                4.6 average
+                4.4 average
               </span>
             </div>
           </div>

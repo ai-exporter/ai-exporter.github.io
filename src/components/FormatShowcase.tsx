@@ -21,8 +21,8 @@ const FormatShowcase = () => {
           </div>
           <p className="max-w-sm text-pretty text-[15px] leading-7 text-body lg:pb-2">
             The same conversation, shaped for sharing, writing, or building.
-            Every format is generated locally and downloads straight to your
-            device.
+            Every format is generated on your device. Markdown and JSON download;
+            the PDF opens a print view.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ const FormatShowcase = () => {
                 <div className="relative w-full rounded-2xl border border-white bg-white/95 p-5 shadow-[0_24px_60px_rgba(12,59,46,0.14)] sm:p-6">
                   <div className="flex items-center justify-between border-b border-hairline-soft pb-3">
                     <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-muted">
-                      ChatGPT / Gemini
+                      ChatGPT, Claude, Gemini, and Google AI Studio
                     </span>
                     <span className="font-mono text-[8.5px] text-muted">
                       Page 1 of 12
@@ -111,14 +111,14 @@ const FormatShowcase = () => {
                       PDF
                     </h3>
                     <p className="mt-1 text-[10.5px] font-medium text-muted">
-                      For sharing
+                      For printing
                     </p>
                   </div>
                 </div>
-                <span className="format-badge">Print-ready</span>
+                <span className="format-badge">Print dialog</span>
               </div>
               <p className="mt-3 max-w-xl text-[13.5px] leading-6 text-body">
-                Beautiful, shareable, ready to send. Supports dark mode, code
+                Beautiful, ready for the print dialog. Supports dark mode, code
                 blocks, tables, inline formatting, and system instructions.
               </p>
             </div>
@@ -261,7 +261,7 @@ const FormatShowcase = () => {
         <div className="mt-6 flex flex-col items-center justify-between gap-3 border-t border-hairline pt-6 sm:flex-row">
           <p className="inline-flex items-center gap-2 text-[11px] font-medium text-muted">
             <Sparkles className="h-3.5 w-3.5 text-forest" />
-            Auto-generated filenames · Full conversation capture · Zero uploads
+            Auto-generated filenames · Full conversation capture
           </p>
           <a
             href="#reviews"

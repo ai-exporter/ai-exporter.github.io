@@ -27,7 +27,7 @@ export const reviews: Review[] = [
     date: "Apr 12, 2026",
     rating: 5,
     quote:
-      "Really useful extension, makes exporting chats super quick and clean without any hassle. I like that everything runs locally, so it feels safe and private too. Only wish it handled very long chats a bit more consistently, but overall it works great.",
+      "Really useful extension, makes exporting chats super quick and clean without any hassle. I like that the export is processed on your device, so it feels safe and private too. Only wish it handled very long chats a bit more consistently, but overall it works great.",
     initials: "V",
     avatarClass: "bg-[#e7f4f9] text-[#075985]",
   },

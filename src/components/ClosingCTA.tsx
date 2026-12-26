@@ -58,16 +58,16 @@ const ClosingCTA = () => {
           <div className="relative mx-auto max-w-2xl">
             <span className="chip">
               <Star className="h-3.5 w-3.5 fill-[#f59e0b] text-[#f59e0b]" />
-              4.6 stars on the Chrome Web Store
+              4.4 stars on the Chrome Web Store
             </span>
 
             <h2 className="mt-6 text-[40px] leading-[0.98] tracking-[-0.045em] text-ink text-balance sm:text-[56px] lg:text-[64px]">
               Keep every conversation worth keeping.
             </h2>
             <p className="mx-auto mt-5 max-w-xl text-pretty text-[15.5px] leading-7 text-body sm:text-base">
-              Export any ChatGPT, Gemini, or Google AI Studio chat to a clean
-              PDF, Markdown, or JSON file, generated locally, saved straight to
-              your device.
+              Export any ChatGPT, Claude, Gemini, or Google AI Studio chat to a clean
+              PDF, Markdown, or JSON file. The PDF opens a print view; Markdown
+              and JSON download to your device.
             </p>
 
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -91,15 +91,11 @@ const ClosingCTA = () => {
             <div className="mt-7 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11.5px] font-medium text-muted sm:text-xs">
               <span className="inline-flex items-center gap-1.5">
                 <Check className="h-3.5 w-3.5 text-forest" />
-                Free forever
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-forest" />
                 No account required
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <ShieldCheck className="h-3.5 w-3.5 text-forest" />
-                100% local processing
+                Conversations stay on your device
               </span>
             </div>
           </div>

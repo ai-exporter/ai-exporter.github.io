@@ -139,7 +139,7 @@ const Navbar = ({ showInstalled }: { showInstalled?: boolean }) => {
                 </a>
               )}
               <p className="mt-4 text-center text-xs text-muted">
-                Free forever · No account required
+                No account required
               </p>
             </div>
           </div>

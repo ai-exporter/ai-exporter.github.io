@@ -6,19 +6,19 @@ import { ArrowUpRight, Mail, MessageCircleQuestion, Plus } from "lucide-react";
 const faqs = [
   {
     q: "Does AI Chat Exporter send my conversations to any server?",
-    a: "No. Everything runs locally in your browser. Your conversations are never uploaded or sent anywhere. An optional anonymous uninstall survey (via Chrome's uninstall API) opens only if you choose to fill it out. No data is collected automatically.",
+    a: "It reads conversation data from the supported platform pages in your browser. An optional Typeform uninstall survey (https://form.typeform.com/to/v8uMY1gu) opens only if you choose to fill it out.",
   },
   {
     q: "Which formats can I export chats to?",
     a: "PDF, Markdown, and JSON. PDF is best for sharing, Markdown for notes apps like Obsidian/Notion, JSON for backups and scripts.",
   },
   {
-    q: "Does it work with ChatGPT, Gemini, and Google AI Studio?",
-    a: "Yes. It works on chatgpt.com, chat.openai.com, gemini.google.com, and aistudio.google.com.",
+    q: "Does it work with ChatGPT, Claude, Gemini, and Google AI Studio?",
+    a: "Yes. It works on chatgpt.com, chat.openai.com, claude.ai on individual chat pages, gemini.google.com, and aistudio.google.com.",
   },
   {
     q: "Is the extension free?",
-    a: "Yes, 100% free with no limits, no account, and no paywall.",
+    a: "Yes, free with no paywall.",
   },
   {
     q: "Can I export very long conversations?",
@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: "What's the difference between PDF and Markdown export?",
-    a: "PDF is a formatted document for sharing/printing. Markdown is plain text with formatting for editing in notes apps.",
+    a: "PDF is a formatted document for printing. Markdown is plain text with formatting for editing in notes apps.",
   },
 ];
 
@@ -75,11 +75,11 @@ const FAQ = () => {
                 </div>
               </div>
               <a
-                href="mailto:rajatjain.dev@gmail.com"
+                href="mailto:hello.rajatjain@gmail.com"
                 className="mt-4 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-forest transition-opacity hover:opacity-70"
               >
                 <Mail className="h-3.5 w-3.5" />
-                rajatjain.dev@gmail.com
+                hello.rajatjain@gmail.com
               </a>
             </div>
 

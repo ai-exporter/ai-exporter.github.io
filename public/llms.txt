@@ -1,36 +1,41 @@
 # AI Chat Exporter
 
-> Free Chrome extension to save and export ChatGPT, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON. 100% local processing. No data ever leaves your browser.
+> Chrome extension to save and export ChatGPT, Claude, Gemini, and Google AI Studio conversations to PDF, Markdown, or JSON.
 
-AI Chat Exporter is a privacy-first Chrome extension that runs entirely in your browser. No servers, no accounts, no cloud. Your conversations stay on your device.
+AI Chat Exporter is a privacy-conscious Chrome extension. It reads conversation data from the supported platform pages in your browser and processes exports on your device. An optional Typeform uninstall survey (https://form.typeform.com/to/v8uMY1gu) is available when you uninstall.
 
 ## Pages
 
 - [Home](https://ai-exporter.github.io/): Landing page with features, how-it-works, format showcase, and FAQ
-- [Privacy Policy](https://ai-exporter.github.io/privacy): Full privacy policy covering data access, permissions, and limited use disclosure
+- [Privacy Policy](https://ai-exporter.github.io/privacy): Full privacy policy covering data access, permissions, PDF staging, downloads, and the uninstall survey
 - [Welcome / Onboarding](https://ai-exporter.github.io/welcome): Post-install welcome page with 3-step setup guide
 
 ## Features
 
-- Export ChatGPT, Gemini, and Google AI Studio conversations
-- Three export formats: PDF (with dark mode), Markdown, JSON
+- Export ChatGPT, Claude, Gemini, and Google AI Studio conversations (platform order: ChatGPT, Claude, Gemini, Google AI Studio)
+- Three export formats: PDF (opens a print view), Markdown, JSON
 - Copy as Markdown to clipboard
 - Auto-generated filenames from your first message
-- Full conversation capture with smart scrolling for 100+ message chats
-- No server, no API calls, no account required
-- Optional anonymous uninstall survey (via Chrome's API)
+- Full conversation capture with smart scrolling for long chats
+- Bundled fonts (Inter, KaTeX, Noto emoji); no remote font fetch
 
 ## Supported Platforms
 
 - chatgpt.com
 - chat.openai.com
+- claude.ai (individual chat pages only)
 - gemini.google.com
 - aistudio.google.com
 
 ## Permissions Used
 
 - activeTab: Read the active conversation tab when you click the extension popup
-- scripting: Extract conversation DOM content from the active tab
-- downloads: Save generated PDF, Markdown, or JSON files
-- storage: Persist local settings (e.g., dark/light mode preference)
-- Host permissions: Limited to aistudio.google.com only (for pre-injecting a helper script)
+- scripting: Extract conversation DOM content via chrome.scripting.executeScript and run helper checks
+- downloads: Save generated Markdown and JSON files to your device
+- storage: Persist local settings and temporary PDF staging
+- unlimitedStorage: Allow large exports to be staged while the export renders
+- Host permissions: aistudio.google.com, chatgpt.com, chat.openai.com, gemini.google.com (static content script at document_start and same-origin endpoint access)
+
+## Version
+
+2.3.0

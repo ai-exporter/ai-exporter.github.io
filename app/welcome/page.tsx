@@ -19,12 +19,12 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Welcome to AI Chat Exporter",
   description:
-    "You're all set! Export ChatGPT, Gemini, and Google AI Studio conversations in 3 simple steps, all locally, no cloud.",
+    "You're all set! Export ChatGPT, Claude, Gemini, and Google AI Studio conversations in 3 simple steps.",
   robots: { index: false, follow: false },
   openGraph: {
     title: "Welcome to AI Chat Exporter",
     description:
-      "You're all set! Export ChatGPT, Gemini, and Google AI Studio conversations in 3 simple steps, all locally, no cloud.",
+      "You're all set! Export ChatGPT, Claude, Gemini, and Google AI Studio conversations in 3 simple steps.",
     type: "website",
     url: "/welcome",
     siteName: "AI Chat Exporter",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Welcome to AI Chat Exporter",
     description:
-      "You're all set! Export ChatGPT, Gemini, and Google AI Studio conversations in 3 simple steps.",
+      "You're all set! Export ChatGPT, Claude, Gemini, and Google AI Studio conversations in 3 simple steps.",
     images: ["/og-image.svg"],
   },
 };
@@ -66,7 +66,8 @@ const steps: Step[] = [
     description: (
       <>
         Go to <strong className="font-semibold text-ink">ChatGPT</strong>,{" "}
-        <strong className="font-semibold text-ink">Gemini</strong>, or{" "}
+        <strong className="font-semibold text-ink">Claude</strong>,{" "}
+        <strong className="font-semibold text-ink">Gemini</strong>, and{" "}
         <strong className="font-semibold text-ink">Google AI Studio</strong> in
         your browser. Open any conversation you want to save.
       </>
@@ -102,8 +103,7 @@ const steps: Step[] = [
         Click the AI Chat Exporter icon. Pick{" "}
         <strong className="font-semibold text-ink">PDF</strong>,{" "}
         <strong className="font-semibold text-ink">Markdown</strong>, or{" "}
-        <strong className="font-semibold text-ink">JSON</strong>, then
-        download. Or copy as Markdown and paste straight into your notes.
+        <strong className="font-semibold text-ink">JSON</strong>. The PDF opens a print view; Markdown and JSON download to your device. Or copy as Markdown and paste straight into your notes.
       </>
     ),
     preview: "export",
@@ -343,12 +343,12 @@ export default function WelcomePage() {
 
               <div className="relative grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
                 <div>
-                  <p className="eyebrow">Local-first</p>
+                  <p className="eyebrow">Your data</p>
                   <h2 className="mt-4 max-w-xl text-[34px] leading-[1.05] tracking-[-0.035em] text-ink text-balance sm:text-[44px]">
-                    Everything runs locally. Your conversations stay yours.
+                    Your conversations stay yours.
                   </h2>
                   <p className="mt-4 text-[14px] leading-7 text-body">
-                    No account needed. Private by design.
+                    No account needed. See the Privacy Policy for details.
                   </p>
 
                   <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
@@ -374,7 +374,7 @@ export default function WelcomePage() {
 
                   <p className="mt-5 flex items-center gap-1.5 text-[12px] text-muted">
                     <Check className="h-3.5 w-3.5 text-forest" />
-                    Works with Google AI Studio too.
+                    Works with ChatGPT, Claude, Gemini, and Google AI Studio.
                   </p>
                 </div>
 
@@ -386,15 +386,7 @@ export default function WelcomePage() {
                     className="relative h-16 w-16 text-forest"
                     strokeWidth={1.4}
                   />
-                  <span className="absolute -top-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-white/80 bg-white px-3 py-1.5 font-mono text-[8px] font-semibold uppercase tracking-[0.16em] text-forest shadow-soft">
-                    No servers
-                  </span>
-                  <span className="absolute -left-2 bottom-6 whitespace-nowrap rounded-full border border-white/80 bg-white px-3 py-1.5 font-mono text-[8px] font-semibold uppercase tracking-[0.16em] text-forest shadow-soft">
-                    No tracking
-                  </span>
-                  <span className="absolute -right-2 bottom-6 whitespace-nowrap rounded-full border border-white/80 bg-white px-3 py-1.5 font-mono text-[8px] font-semibold uppercase tracking-[0.16em] text-forest shadow-soft">
-                    0 uploads
-                  </span>
+                  <span className="absolute -top-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-white/80 bg-white px-3 py-1.5 font-mono text-[8px] font-semibold uppercase tracking-[0.16em] text-forest shadow-soft">ChatGPT, Claude, Gemini, Google AI Studio</span>
                 </div>
               </div>
             </div>

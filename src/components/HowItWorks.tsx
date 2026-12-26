@@ -19,7 +19,7 @@ const steps = [
     icon: ExternalLink,
     title: "Open Chat",
     description:
-      "Navigate to any conversation in ChatGPT, Gemini, or Google AI Studio.",
+      "Navigate to any conversation in ChatGPT, Claude, Gemini, or Google AI Studio.",
   },
   {
     num: "02",
@@ -33,7 +33,7 @@ const steps = [
     icon: Download,
     title: "Export",
     description:
-      "Hit Export Now or Copy. Your file downloads instantly, or it's in your clipboard. Runs in under 3 seconds for most chats.",
+      "Hit Export Now or Copy. Your file downloads, or it's in your clipboard.",
   },
 ];
 
@@ -189,7 +189,7 @@ const HowItWorks = () => {
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-pretty text-[15px] leading-7 text-body sm:text-base">
               Three steps from a conversation to a file you own. No setup, no
-              account, no waiting on a server.
+              account.
             </p>
           </div>
 
